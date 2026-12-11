@@ -277,6 +277,20 @@ On our existing Forge **development** installation, we scheduled the example on 
 
 This proves a scheduled comment on the QA installation, not a new Marketplace installation, production subscription activation or email delivery. The screenshot is public so you can inspect the result without access to our test site. [Try the same steps with Teammate Reminders for Jira](https://marketplace.atlassian.com/apps/2781565032/teammate-reminders-for-jira).
 
+## Checked against a year of real Jira issues
+
+Two options in the form exist because of what happens between setting a reminder and sending it: the issue may be finished, or it may change hands. To see how often, I replayed both on real issues: Apache's public Jira (read-only REST), the newest 500 issues of KAFKA, CASSANDRA, SOLR, HIVE and SPARK. For every issue that was open and assigned, a reminder "to the assignee" was set every Monday 09:00 UTC of the last year (48 Mondays), due 1, 7 and 30 days later, and the issue history decided who owned it and whether it was resolved at each end. Result on 3,162 reminders over 653 issues (10 December 2026):
+
+| Due in | Issue already resolved when it would go out | Assignee changed before it would go out |
+|---|---|---|
+| 1 day | 60 (1.9%) | 3 (0.1%) |
+| 7 days | 307 (9.7%) | 21 (0.7%) |
+| 30 days | 791 (25.0%) | 52 (1.6%) |
+
+What this means for the form: "Skip if the issue is already done" is the option that matters most. One reminder in four set a month ahead, and one in ten set a week ahead, would land on an issue that was already finished. A handover before the reminder is rarer (about 1 in 60 at 30 days), and in those cases a reminder that froze the name at creation would reach someone who no longer owns the issue; Teammate Reminders resolves "assignee" when it sends.
+
+Limits: open-source projects, not a business team; only issues created in the last two years; resolution is read from the Jira resolution field, so an issue closed without a resolution counts as open. The replay rules are tested with `node --test test/` and the script is `node scripts/public-jira-backtest.mjs`; the cases where the owner changed are in [docs/public-jira-backtest.json](docs/public-jira-backtest.json).
+
 ## For Jira admins
 
 

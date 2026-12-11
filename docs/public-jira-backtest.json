@@ -1,0 +1,802 @@
+{
+ "summary": {
+  "generatedAt": "2026-12-11T00:21:51.395Z",
+  "projects": [
+   "KAFKA",
+   "CASSANDRA",
+   "SOLR",
+   "HIVE",
+   "SPARK"
+  ],
+  "issuesRead": 2500,
+  "mondays": 48,
+  "byHorizon": {
+   "1d": {
+    "reminders": 3162,
+    "issues": 653,
+    "ownerChanged": 3,
+    "ownerChangedRate": 0.001,
+    "resolvedBeforeDue": 60,
+    "resolvedBeforeDueRate": 0.019
+   },
+   "7d": {
+    "reminders": 3162,
+    "issues": 653,
+    "ownerChanged": 21,
+    "ownerChangedRate": 0.007,
+    "resolvedBeforeDue": 307,
+    "resolvedBeforeDueRate": 0.097
+   },
+   "30d": {
+    "reminders": 3162,
+    "issues": 653,
+    "ownerChanged": 52,
+    "ownerChangedRate": 0.016,
+    "resolvedBeforeDue": 791,
+    "resolvedBeforeDueRate": 0.25
+   }
+  }
+ },
+ "changed": [
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21448",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER301972",
+   "atDue": "dajac",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21448",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER301972",
+   "atDue": "dajac",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21412",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 1,
+   "atSet": "chia7712",
+   "atDue": "tunchungcheng",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21412",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 7,
+   "atSet": "chia7712",
+   "atDue": "tunchungcheng",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21412",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "chia7712",
+   "atDue": "tunchungcheng",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21352",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 7,
+   "atSet": "chia7712",
+   "atDue": "seanlin",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21352",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "chia7712",
+   "atDue": "seanlin",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21346",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER300183",
+   "atDue": "alau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21346",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER300183",
+   "atDue": "alau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21345",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER300183",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21345",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER300183",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21345",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER300183",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21338",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "bbejeck",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21338",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "bbejeck",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21338",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 7,
+   "atSet": "bbejeck",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21338",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 30,
+   "atSet": "bbejeck",
+   "atDue": "mark5taylor",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21336",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 7,
+   "atSet": "chia7712",
+   "atDue": "doyeon",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "KAFKA",
+   "key": "KAFKA-21336",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "chia7712",
+   "atDue": "doyeon",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21723",
+   "setAt": "2026-10-12T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER314881",
+   "atDue": "saranya_k",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21723",
+   "setAt": "2026-10-19T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER314881",
+   "atDue": "saranya_k",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21723",
+   "setAt": "2026-10-19T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER314881",
+   "atDue": "saranya_k",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21720",
+   "setAt": "2026-09-28T09:00:00.000Z",
+   "days": 7,
+   "atSet": "mmuzaf",
+   "atDue": "smiklosovic",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21720",
+   "setAt": "2026-09-28T09:00:00.000Z",
+   "days": 30,
+   "atSet": "mmuzaf",
+   "atDue": "smiklosovic",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-10-05T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311854",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-10-12T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311854",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-10-19T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311854",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER311854",
+   "atDue": "jonmeredith",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311854",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 7,
+   "atSet": "jonmeredith",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21649",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "jonmeredith",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER314421",
+   "atDue": "JIRAUSER283995",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER314421",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER314421",
+   "atDue": "JIRAUSER283995",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER314421",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-14T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER283995",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-21T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER283995",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-28T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER283995",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21595",
+   "setAt": "2026-09-28T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER283995",
+   "atDue": "aviau",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 1,
+   "atSet": "dnk",
+   "atDue": "taejin",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 7,
+   "atSet": "dnk",
+   "atDue": "taejin",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 30,
+   "atSet": "dnk",
+   "atDue": "frankgh",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "taejin",
+   "atDue": "frankgh",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 30,
+   "atSet": "taejin",
+   "atDue": "frankgh",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-09-14T09:00:00.000Z",
+   "days": 7,
+   "atSet": "taejin",
+   "atDue": "frankgh",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21587",
+   "setAt": "2026-09-14T09:00:00.000Z",
+   "days": 30,
+   "atSet": "taejin",
+   "atDue": "frankgh",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21520",
+   "setAt": "2026-07-20T09:00:00.000Z",
+   "days": 30,
+   "atSet": "maedhroz",
+   "atDue": "pranavshenoy06",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21520",
+   "setAt": "2026-07-27T09:00:00.000Z",
+   "days": 30,
+   "atSet": "maedhroz",
+   "atDue": "pranavshenoy06",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21520",
+   "setAt": "2026-08-03T09:00:00.000Z",
+   "days": 7,
+   "atSet": "maedhroz",
+   "atDue": "pranavshenoy06",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21520",
+   "setAt": "2026-08-03T09:00:00.000Z",
+   "days": 30,
+   "atSet": "maedhroz",
+   "atDue": "pranavshenoy06",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21499",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 30,
+   "atSet": "beobal",
+   "atDue": "cscotta",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21498",
+   "setAt": "2026-08-17T09:00:00.000Z",
+   "days": 30,
+   "atSet": "iamaleksey",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21498",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 30,
+   "atSet": "iamaleksey",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21498",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "iamaleksey",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21498",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 7,
+   "atSet": "iamaleksey",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21498",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 30,
+   "atSet": "iamaleksey",
+   "atDue": "nivy",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21460",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 7,
+   "atSet": "frankgh",
+   "atDue": "rustyrazorblade",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "CASSANDRA",
+   "key": "CASSANDRA-21460",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "frankgh",
+   "atDue": "rustyrazorblade",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30136",
+   "setAt": "2026-10-12T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER312388",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30136",
+   "setAt": "2026-10-19T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER312388",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30136",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER312388",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30136",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER312388",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30136",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER312388",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30105",
+   "setAt": "2026-10-26T09:00:00.000Z",
+   "days": 30,
+   "atSet": "dkuzmenko",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30105",
+   "setAt": "2026-11-02T09:00:00.000Z",
+   "days": 30,
+   "atSet": "dkuzmenko",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-30105",
+   "setAt": "2026-11-09T09:00:00.000Z",
+   "days": 30,
+   "atSet": "dkuzmenko",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29831",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311892",
+   "atDue": "rubenql",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29831",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 1,
+   "atSet": "JIRAUSER311892",
+   "atDue": "rubenql",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29831",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 7,
+   "atSet": "JIRAUSER311892",
+   "atDue": "rubenql",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29831",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "JIRAUSER311892",
+   "atDue": "rubenql",
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29732",
+   "setAt": "2026-08-24T09:00:00.000Z",
+   "days": 30,
+   "atSet": "abstractdog",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29732",
+   "setAt": "2026-08-31T09:00:00.000Z",
+   "days": 30,
+   "atSet": "abstractdog",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29732",
+   "setAt": "2026-09-07T09:00:00.000Z",
+   "days": 30,
+   "atSet": "abstractdog",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29732",
+   "setAt": "2026-09-14T09:00:00.000Z",
+   "days": 7,
+   "atSet": "abstractdog",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29732",
+   "setAt": "2026-09-14T09:00:00.000Z",
+   "days": 30,
+   "atSet": "abstractdog",
+   "atDue": null,
+   "fixedNameWrong": true,
+   "doneBeforeDue": false
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29694",
+   "setAt": "2026-07-06T09:00:00.000Z",
+   "days": 7,
+   "atSet": "zabetak",
+   "atDue": "InvisibleProgrammer",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  },
+  {
+   "project": "HIVE",
+   "key": "HIVE-29694",
+   "setAt": "2026-07-06T09:00:00.000Z",
+   "days": 30,
+   "atSet": "zabetak",
+   "atDue": "InvisibleProgrammer",
+   "fixedNameWrong": true,
+   "doneBeforeDue": true
+  }
+ ]
+}
