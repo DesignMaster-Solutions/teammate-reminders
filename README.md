@@ -19,10 +19,19 @@ Recipients are resolved when the reminder is sent, so if the issue changes hands
 
 The app checks for due reminders every 5 minutes. Delivery is not an exact-time guarantee: processing and retries can delay it. Check **Apps > My reminders** for the current status.
 
+### When Jira does not answer
+
+A send that fails is tried again after about 5 minutes, 15 minutes, 1 hour and 4 hours: 5 tries in a little over 5 hours. While it waits, **My reminders** shows **retrying (N of 5)** and **When** shows the next try. After the last try:
+
+- A one-off reminder moves to **History** as **failed after 5 tries**. **Snooze 1 day** or **1 week** sets it again.
+- A repeating reminder skips that date, stays in **Upcoming** for the next one at its usual time, and shows **pending (last one failed)** until a send works.
+
+Before December 13, 2026 the 5 tries took about 25 minutes, and a repeating reminder stopped for good after them. If you have one in **History** as **failed after 5 tries**, snooze it to start it again; it repeats from the new date.
+
 ## See, snooze and cancel your reminders
 
 - **On the issue:** the panel lists every pending reminder on that issue. Only the person who created a reminder can cancel it.
-- **Everywhere:** in the Jira sidebar, open **Apps > My reminders** for the reminders you created: **Upcoming** on top, the next one to go out first, and **History** below (sent, cancelled, failed), newest first. **Snooze 1 day** or **1 week** moves an upcoming reminder later, or sends a reminder that already went out once more, one day or one week from now; **Cancel** stops an upcoming one. The status says why a reminder did not go out: **not sent: issue was done** (you chose to skip done issues), **not sent: issue deleted**, **not sent: nobody to notify** (for example, no assignee yet), **retrying (N of 5)** while Jira is not answering, and **failed after 5 tries** after that.
+- **Everywhere:** in the Jira sidebar, open **Apps > My reminders** for the reminders you created: **Upcoming** on top, the next one to go out first, and **History** below (sent, cancelled, failed), newest first. **Snooze 1 day** or **1 week** moves an upcoming reminder later, or sends a reminder that already went out or failed once more, one day or one week from now; **Cancel** stops an upcoming one. The status says why a reminder did not go out: **not sent: issue was done** (you chose to skip done issues), **not sent: issue deleted**, **not sent: nobody to notify** (for example, no assignee yet), **retrying (N of 5)** while Jira is not answering, **pending (last one failed)** for a repeating reminder that missed its last date, and **failed after 5 tries** for a one-off.
 
 ### When the reminder is not yours
 
